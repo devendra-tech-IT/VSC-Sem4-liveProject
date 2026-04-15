@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423363453784",
+    "project_id": "dev-xerox",
+    "storage_bucket": "dev-xerox.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423363453784:android:daf21f8b853af90861fb2d",
+        "android_client_info": {
+          "package_name": "com.devxerox.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0BUE_eE1JM3wo8zEi5qJBVdcjPGF-9ww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
